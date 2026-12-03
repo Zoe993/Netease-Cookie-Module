@@ -1,0 +1,9 @@
+#!name=网易云Cookie获取
+#!desc=拦截网易云请求，获取含 MUSIC_U 的 Cookie，通知显示，去日志/BoxJS 复制。只读 Cookie，不改请求、不做签到。
+#!author=助手
+
+[Script]
+网易云Cookie获取 = type=http-request,pattern=^https://music\.163\.com/,script-path=https://raw.githubusercontent.com/Zoe993/Netease-Cookie-Module/main/Netease-Cookie-Capture.js,requires-body=false
+
+[MITM]
+hostname = %APPEND% music.163.com
